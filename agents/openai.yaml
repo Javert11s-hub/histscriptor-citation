@@ -1,0 +1,4 @@
+interface:
+  display_name: "HistScriptor Basic｜史笺基础引注助手"
+  short_description: "识别常见历史文献、检查缺失字段并生成可核验的基础引注"
+  default_prompt: "Use $histscriptor-basic to extract the supplied bibliographic fields, report missing metadata, and generate a basic historical citation."

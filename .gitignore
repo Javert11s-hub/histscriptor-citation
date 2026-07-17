@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

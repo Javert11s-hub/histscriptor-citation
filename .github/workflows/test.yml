@@ -1,0 +1,29 @@
+name: Offline tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Report bundled runtime
+        run: node --version
+      - name: Run offline Node.js tests
+        run: npm test
+      - name: Check required Skill files
+        run: |
+          test -f SKILL.md
+          test -f agents/openai.yaml
+          test -f LICENSE
+          test -f TRADEMARKS.md
+          test -f scripts/normalize-input.js
+          test -f scripts/validate-fields.js
+          test -f scripts/format-citation.js

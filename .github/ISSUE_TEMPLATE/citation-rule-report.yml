@@ -1,0 +1,52 @@
+name: Citation rule report
+description: Report a general historical citation boundary or documentation issue.
+title: "[Citation rule] "
+labels:
+  - citation-rule
+body:
+  - type: markdown
+    attributes:
+      value: |
+        HistScriptor Basic provides general full citations, not guaranteed journal-specific compliance. Use neutral, reconstructed examples and cite a public rule description when available.
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source type
+      options:
+        - Book
+        - Journal article
+        - Book chapter
+        - Thesis
+        - Newspaper
+        - Archival record
+        - Published document collection
+        - Government document series
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Neutral example
+      description: Do not paste a third-party work in full or disclose private archival research.
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Proposed behavior boundary
+      description: State which supplied fields should be used, omitted, or marked for review.
+    validations:
+      required: true
+  - type: textarea
+    id: public_basis
+    attributes:
+      label: Public basis, if any
+      description: Give a short citation or public URL; do not reproduce a full copyrighted guide.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: This report does not claim that HistScriptor Basic is an official editorial tool.
+          required: true

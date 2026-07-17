@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible parser, validation, formatter, or packaging problem.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use a reconstructed minimal example. Do not include credentials, private research material, restricted full text, or personally identifiable information.
+  - type: textarea
+    id: input
+    attributes:
+      label: Minimal input
+      description: Provide the smallest non-sensitive input that reproduces the problem.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Explain the expected field or boundary without requesting fabricated metadata.
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: "20.x"
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety
+      options:
+        - label: I removed private, restricted, and identifying material from this report.
+          required: true

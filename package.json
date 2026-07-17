@@ -1,0 +1,13 @@
+{
+  "name": "histscriptor-basic-skill",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/formatter.test.js tests/validation.test.js tests/batch.test.js tests/security.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
