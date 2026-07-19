@@ -8,7 +8,7 @@
 
 ## 零基础使用：只要上传一个文件
 
-如果你不懂 GitHub、插件、代码或 Skill，先使用 **Lite Markdown** 即可。它适合 ChatGPT、Claude、Gemini、Kimi、DeepSeek、通义等支持上传文件的 AI。
+如果你不懂 GitHub、插件、代码或 Skill，先使用 **简易的Markdown** 即可。它适合 ChatGPT、Claude、Gemini、Kimi、DeepSeek、通义等支持上传文件的 AI。
 
 1. 打开 [Releases 下载页](https://github.com/Javert11s-hub/histscriptor-citation/releases)，下载名为 `histscriptor-citation-lite-v<version>.md` 的文件；
 2. 打开你平常使用的 AI 新对话，把这个 `.md` 文件拖进去或点击回形针上传；
