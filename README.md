@@ -1,4 +1,4 @@
-# 史笺 HistScriptor Citation
+# 史笺 HistScriptor Citation 历史学论文引注与参考文献助手
 
 **历史学论文引注与参考文献助手。**
 
