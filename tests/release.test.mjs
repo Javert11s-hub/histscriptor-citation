@@ -21,6 +21,16 @@ test('release audit blocks private source markers', () => {
   assert.match(builder, /用户上传/u)
 })
 
+test('Lite Markdown keeps the actionable citation contract', () => {
+  const lite = fs.readFileSync(path.join(root, 'tools', 'lite-template.md'), 'utf8')
+  for (const requirement of ['不替用户创造证据', '《历史研究》', '《世界历史》', '《近代史研究》', '馆藏档案', '首次引用', 'PDF 页序', '转引', '联合国文件', '缺失或待核验字段', '问题位置—问题—建议']) {
+    assert.match(lite, new RegExp(requirement, 'u'))
+  }
+  const bytes = Buffer.byteLength(lite.replaceAll('{{version}}', '0.0.0'))
+  assert.ok(bytes >= 12000, `Lite Markdown is too small: ${bytes} bytes`)
+  assert.ok(bytes <= 30000, `Lite Markdown exceeds 30000 bytes: ${bytes}`)
+})
+
 test('GitHub Actions use immutable commit SHAs', () => {
   for (const name of ['test.yml', 'release-build.yml']) {
     const workflow = fs.readFileSync(path.join(root, '.github', 'workflows', name), 'utf8')
