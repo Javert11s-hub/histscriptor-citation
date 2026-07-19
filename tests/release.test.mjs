@@ -30,6 +30,15 @@ test('GitHub Actions use immutable commit SHAs', () => {
   }
 })
 
+test('tagged builds publish every release artifact', () => {
+  const workflow = fs.readFileSync(path.join(root, '.github', 'workflows', 'release-build.yml'), 'utf8')
+  assert.match(workflow, /contents:\s+write/u)
+  assert.match(workflow, /release_tag/u)
+  assert.match(workflow, /RELEASE_TAG/u)
+  assert.match(workflow, /gh release (?:create|upload)/u)
+  assert.match(workflow, /release\/\*/u)
+})
+
 test('citation metadata points to the canonical repository', () => {
   const citation = fs.readFileSync(path.join(root, 'CITATION.cff'), 'utf8')
   assert.match(citation, /repository-code:\s+"https:\/\/github\.com\/Javert11s-hub\/histscriptor-citation"/u)
