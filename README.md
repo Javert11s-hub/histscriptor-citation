@@ -50,7 +50,6 @@
 |---|---|---|
 | Full | 支持文件夹 Skill 的 Agent 用户 | 完整 Skill、规则与脚本；功能最完整。 |
 | Codex Plugin | Codex 用户 | Plugin 封装及完整 Skill。 |
-| RedSkill | RedSkill 用户 | 无脚本兼容版；不承诺 OCR、联网核验或 Word 写回。 |
 | Lite Markdown | 不安装 Skill 的用户 | 上传或粘贴给 AI 使用；不含完整规则和脚本。 |
 | 期刊规则包 | 想查询具体刊物的用户 | 56 个独立 Markdown 说明文件与支持矩阵。 |
 
