@@ -10,6 +10,8 @@ const ruleFiles = ['catalog.json', 'source-conventions.json', 'venues.json', 'ou
 const engineContractVersion = 1
 const detailAliases = { low: 'compact', standard: 'standard', performance: 'debug' }
 const outputDetails = new Set(['compact', 'standard', 'debug'])
+const exportMarkerName = '.histscriptor-export'
+const exportMarkerContent = 'HistScriptor Citation managed export directory\n'
 
 const sourceSchemas = {
   book: { required: ['authors', 'title', 'publisher', 'year'], optional: ['language', 'place', 'volume', 'edition', 'translators', 'locator', 'doi', 'isbn'] },
@@ -547,21 +549,43 @@ async function walk(root, prefix = '') {
   return entries
 }
 
-async function exportAll(data, outputRoot = path.resolve('generated')) {
+function exportPath(root, name) {
+  const target = path.resolve(root, name)
+  if (!target.startsWith(`${root}${path.sep}`)) throw new Error('拒绝访问导出目录之外的路径。')
+  return target
+}
+
+async function prepareExportRoot(outputRoot) {
   const generated = path.resolve(outputRoot)
   if (generated === path.parse(generated).root) throw new Error('拒绝写入文件系统根目录。')
-  await Promise.all(['generic', 'journals', 'source-conventions'].map((name) => fs.rm(path.join(generated, name), { recursive: true, force: true })))
-  await fs.mkdir(path.join(generated, 'generic'), { recursive: true })
-  await fs.mkdir(path.join(generated, 'journals'), { recursive: true })
-  await fs.mkdir(path.join(generated, 'source-conventions'), { recursive: true })
-  await fs.writeFile(path.join(generated, 'generic', 'histscriptor-citation-instructions.md'), genericMarkdown())
+  const marker = exportPath(generated, exportMarkerName)
+  const stat = await fs.stat(generated).catch((error) => error?.code === 'ENOENT' ? null : Promise.reject(error))
+  if (stat && !stat.isDirectory()) throw new Error('导出目标必须是目录。')
+  if (!stat) await fs.mkdir(generated, { recursive: true })
+  const entries = await fs.readdir(generated)
+  if (entries.length) {
+    const markerContent = await fs.readFile(marker, 'utf8').catch((error) => error?.code === 'ENOENT' ? null : Promise.reject(error))
+    if (markerContent !== exportMarkerContent) throw new Error('拒绝清理非空且缺少有效 HistScriptor 标记的目录。请使用空目录或既有导出目录。')
+  } else {
+    await fs.writeFile(marker, exportMarkerContent, { flag: 'wx' })
+  }
+  return generated
+}
+
+async function exportAll(data, outputRoot = path.resolve('generated')) {
+  const generated = await prepareExportRoot(outputRoot)
+  const managedDirectories = ['generic', 'journals', 'source-conventions'].map((name) => exportPath(generated, name))
+  await Promise.all(managedDirectories.map((target) => fs.rm(target, { recursive: true, force: true })))
+  await Promise.all(managedDirectories.map((target) => fs.mkdir(target, { recursive: true })))
+  await fs.writeFile(exportPath(generated, 'generic/histscriptor-citation-instructions.md'), genericMarkdown())
   const conventionNames = new Map(data.conventions.conventions.map((item) => [item.id, item.name]))
-  await Promise.all(data.catalog.journals.map((journal, index) => fs.writeFile(path.join(generated, 'journals', journalFileName(journal, index)), journalMarkdown(journal, conventionNames))))
-  await Promise.all(data.conventions.conventions.map((item) => fs.writeFile(path.join(generated, 'source-conventions', `${item.id}.md`), conventionMarkdown(item))))
+  await Promise.all(data.catalog.journals.map((journal, index) => fs.writeFile(exportPath(generated, `journals/${journalFileName(journal, index)}`), journalMarkdown(journal, conventionNames))))
+  await Promise.all(data.conventions.conventions.map((item) => fs.writeFile(exportPath(generated, `source-conventions/${item.id}.md`), conventionMarkdown(item))))
   const skillEntries = (await walk(skillRoot, 'histscriptor-citation')).filter((entry) => !entry.name.includes('/references/rules/'))
   for (const name of ['catalog.json', 'source-conventions.json', 'venues.json', 'output-formats.json']) skillEntries.push({ name: `histscriptor-citation/references/rules/${name}`, data: await fs.readFile(path.join(data.root, name)) })
-  await fs.writeFile(path.join(generated, 'histscriptor-citation.zip'), zipStore(skillEntries))
-  return { journals: data.catalog.journals.length, conventions: data.conventions.conventions.length, zip: path.join(generated, 'histscriptor-citation.zip') }
+  const zip = exportPath(generated, 'histscriptor-citation.zip')
+  await fs.writeFile(zip, zipStore(skillEntries))
+  return { journals: data.catalog.journals.length, conventions: data.conventions.conventions.length, zip }
 }
 
 const capabilities = [

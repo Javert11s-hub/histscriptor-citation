@@ -20,3 +20,17 @@ test('release audit blocks private source markers', () => {
   const builder = fs.readFileSync(path.join(root, 'tools', 'build-release.mjs'), 'utf8')
   assert.match(builder, /用户上传/u)
 })
+
+test('GitHub Actions use immutable commit SHAs', () => {
+  for (const name of ['test.yml', 'release-build.yml']) {
+    const workflow = fs.readFileSync(path.join(root, '.github', 'workflows', name), 'utf8')
+    const actions = [...workflow.matchAll(/uses:\s+actions\/[^@\s]+@([^\s#]+)/gu)]
+    assert.ok(actions.length > 0, `${name} has no GitHub Actions dependencies`)
+    for (const [, ref] of actions) assert.match(ref, /^[0-9a-f]{40}$/u, `${name} uses mutable ref ${ref}`)
+  }
+})
+
+test('citation metadata points to the canonical repository', () => {
+  const citation = fs.readFileSync(path.join(root, 'CITATION.cff'), 'utf8')
+  assert.match(citation, /repository-code:\s+"https:\/\/github\.com\/Javert11s-hub\/histscriptor-citation"/u)
+})

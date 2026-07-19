@@ -355,6 +355,8 @@ test('exports and validates the public candidate without private source files', 
   const destination = fs.mkdtempSync(path.join(os.tmpdir(), 'histscriptor-release-'))
   try {
     run('export-all', { output: destination })
+    run('export-all', { output: destination })
+    assert.equal(fs.readFileSync(path.join(destination, '.histscriptor-export'), 'utf8'), 'HistScriptor Citation managed export directory\n')
     const result = run('validate', { output: destination })
     assert.equal(result.ok, true, result.errors.join('\n'))
     assert.equal(fs.readdirSync(path.join(destination, 'journals')).length, 56)
@@ -373,6 +375,35 @@ test('exports and validates the public candidate without private source files', 
     })
     assert.equal(converted.status, 0, converted.stderr)
     assert.equal(JSON.parse(converted.stdout).results[0].citation, '王明：《近代中国史》，北京：中华书局，2020年，第12页。')
+  } finally {
+    fs.rmSync(destination, { recursive: true, force: true })
+  }
+})
+
+test('export-all refuses the filesystem root', () => {
+  const child = spawnSync(process.execPath, [script, 'export-all'], {
+    cwd: root,
+    input: JSON.stringify({ output: path.parse(root).root }),
+    encoding: 'utf8',
+  })
+  assert.notEqual(child.status, 0)
+  assert.match(child.stderr, /根目录/u)
+})
+
+test('export-all refuses to clean a non-empty unmarked directory', () => {
+  const destination = fs.mkdtempSync(path.join(os.tmpdir(), 'histscriptor-unsafe-export-'))
+  const userFile = path.join(destination, 'generic', 'user-file.txt')
+  try {
+    fs.mkdirSync(path.dirname(userFile), { recursive: true })
+    fs.writeFileSync(userFile, 'keep me')
+    const child = spawnSync(process.execPath, [script, 'export-all'], {
+      cwd: root,
+      input: JSON.stringify({ output: destination }),
+      encoding: 'utf8',
+    })
+    assert.notEqual(child.status, 0)
+    assert.match(child.stderr, /非空|标记/u)
+    assert.equal(fs.readFileSync(userFile, 'utf8'), 'keep me')
   } finally {
     fs.rmSync(destination, { recursive: true, force: true })
   }
