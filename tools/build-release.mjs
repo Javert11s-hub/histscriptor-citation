@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const version = JSON.parse(await fs.readFile(path.join(root, 'package.json'), 'utf8')).version
+const liteTemplate = await fs.readFile(path.join(root, 'tools', 'lite-template.md'), 'utf8')
 const output = process.argv.includes('--verify') ? await fs.mkdtemp(path.join(os.tmpdir(), 'histscriptor-release-')) : path.join(root, 'release')
 const skill = path.join(root, 'skills', 'histscriptor-citation')
 const catalog = JSON.parse(await fs.readFile(path.join(skill, 'references', 'rules', 'catalog.json'), 'utf8'))
@@ -57,7 +58,7 @@ function redSkill() {
 }
 
 function lite() {
-  return `# HistScriptor Citation Lite\n\n用于历史学脚注和参考文献的安全提示词。\n\n1. 先判断来源类型和用户实际使用版本。\n2. 不补造作者、出版项、页码、DOI、档号或访问经历。\n3. 不混用原著、译本、再版、卷册或电子载体信息。\n4. 保留解释性文字、转引关系和复合脚注中的连接语。\n5. 缺项、冲突或推断字段必须标为待确认。\n6. 用户说“修改”时给出修订副本与修改说明；说“检查”时仅给简明检查结果。\n\n版本：${version}\n`
+  return liteTemplate.replaceAll('{{version}}', version)
 }
 
 function journalFileName(journal, index) {
