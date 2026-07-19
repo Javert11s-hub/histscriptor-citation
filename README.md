@@ -9,17 +9,6 @@ HistScriptor Citation 用于生成、修改、检查和统一历史学论文中�
 - [查看完整 Skill](skills/histscriptor-citation/SKILL.md)
 - [查看 56 种刊物规则数据](skills/histscriptor-citation/references/rules/catalog.json)
 
-## 与 HistScriptor.site 的关系
-
-本仓库与 [HistScriptor.site](https://histscriptor.site) 同属“史笺 HistScriptor”项目，但承担不同用途：
-
-- **本仓库**维护 HistScriptor Citation 的开源 Skill、规则资料、安装包和版本记录，适合在 Codex 或其他 Agent 中长期使用；
-- **HistScriptor.site** 面向不希望安装 Skill 的普通用户，提供更直观的网页操作方式。
-
-后续将继续维护和完善网站端的机器生成引注功能，使用户能够通过粘贴书目信息、已有引注、链接或截图等方式生成和核对引用，再直接复制结果。网站与 Skill 会尽量共享相同的规则基础，但由于运行环境和交互方式不同，两者的具体能力可能不会完全一致。
-
-需要在 Agent 中反复处理论文引注时，建议安装本仓库的完整 Skill；只想快速生成或修改少量引注时，可以优先使用 HistScriptor.site 或 Lite Markdown。
-
 ## 它能做什么
 
 - 修改已有脚注，统一引注和参考文献格式；
@@ -290,6 +279,17 @@ npm run release:verify
 **提交 Issue 时，请只提供脱敏、可公开复现的材料；不要上传私人研究计划、未公开档案、访问凭证或用户文件。**
 
 需要报告安全问题时，请不要在公开 Issue 中粘贴密钥、Token、账号信息或未公开文件内容。
+
+## 与 HistScriptor.site 的关系
+
+本仓库与 [HistScriptor.site](https://histscriptor.site) 同属“史笺 HistScriptor”项目，但承担不同用途：
+
+- **本仓库**维护 HistScriptor Citation 的开源 Skill、规则资料、安装包和版本记录，适合在 Codex 或其他 Agent 中长期使用；
+- **HistScriptor.site** 面向不希望安装 Skill 的普通用户，提供更直观的网页操作方式。
+
+后续将继续维护和完善网站端的机器生成引注功能，使用户能够通过粘贴书目信息、已有引注、链接或截图等方式生成和核对引用，再直接复制结果。网站与 Skill 会尽量共享相同的规则基础，但由于运行环境和交互方式不同，两者的具体能力可能不会完全一致。
+
+需要在 Agent 中反复处理论文引注时，建议安装本仓库的完整 Skill；只想快速生成或修改少量引注时，可以优先使用 HistScriptor.site 或 Lite Markdown。
 
 ## 引用与许可证
 
