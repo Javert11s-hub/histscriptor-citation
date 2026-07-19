@@ -1,6 +1,6 @@
 interface:
-  display_name: "HistScriptor Citation｜史笺引注助手"
-  short_description: "校对历史学脚注、参考文献及档案和公共机构文献"
+  display_name: "史笺｜历史学论文引注与参考文献助手"
+  short_description: "修改历史学论文脚注、引注格式与参考文献"
   default_prompt: "使用 $histscriptor-citation 根据我的真实意图处理引注：简单任务直接处理，文档任务区分报告、建议和修改，保留原稿并默认生成简明Markdown说明。"
 policy:
   allow_implicit_invocation: true

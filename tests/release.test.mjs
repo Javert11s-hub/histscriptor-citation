@@ -10,7 +10,10 @@ test('build verification creates and removes only temporary release artifacts', 
   assert.equal(result.status, 0, result.stderr)
   const output = JSON.parse(result.stdout)
   assert.equal(output.output, 'temporary-cleaned')
-  assert.equal(output.files.length, 4)
+  assert.equal(output.journalCount, 56)
+  assert.equal(output.files.length, 6)
+  assert.ok(output.files.some((file) => file.includes('journal-support')))
+  assert.ok(output.files.some((file) => file.includes('journal-rules')))
 })
 
 test('release audit blocks private source markers', () => {

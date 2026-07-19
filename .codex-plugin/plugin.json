@@ -1,13 +1,13 @@
 {
   "name": "histscriptor-citation",
   "version": "0.2.0",
-  "description": "Generate, revise, audit, and normalize historical citations and bibliographies.",
+  "description": "史笺：修改中文历史学论文脚注、引注格式与参考文献。",
   "author": { "name": "杨汶锦" },
   "license": "Apache-2.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "HistScriptor Citation｜史笺引注助手",
-    "shortDescription": "校对历史学脚注、参考文献与史料引注",
+    "displayName": "史笺｜历史学论文引注与参考文献助手",
+    "shortDescription": "修改历史学论文脚注、引注格式与参考文献",
     "longDescription": "生成、修改与核对历史学引注；保留证据状态和待确认字段。",
     "developerName": "杨汶锦",
     "category": "Productivity",
