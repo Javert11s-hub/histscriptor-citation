@@ -1,4 +1,4 @@
-name: Offline tests
+name: Verify source and temporary release artifacts
 
 on:
   push:
@@ -16,14 +16,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Report bundled runtime
         run: node --version
-      - name: Run offline Node.js tests
+      - name: Run Node.js tests
         run: npm test
-      - name: Check required Skill files
-        run: |
-          test -f SKILL.md
-          test -f agents/openai.yaml
-          test -f LICENSE
-          test -f TRADEMARKS.md
-          test -f scripts/normalize-input.js
-          test -f scripts/validate-fields.js
-          test -f scripts/format-citation.js
+      - name: Verify release artifacts without publishing
+        run: npm run release:verify

@@ -1,0 +1,2774 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-07-18",
+  "supportSummary": {
+    "complete": 31,
+    "basic": 19,
+    "listed": 6
+  },
+  "journals": [
+    {
+      "id": "historical-research",
+      "name": "《历史研究》",
+      "aliases": [
+        "历史研究"
+      ],
+      "category": "历史学综合",
+      "support": "complete",
+      "conversionReady": true,
+      "guideline": {
+        "title": "关于《历史研究》文献引证标注方式的规定／《历史研究》引文格式",
+        "version": "2005年起实行；2026-07以26篇刊文核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "规范文件已取得；2026年第1—4期刊文已系统核验",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "2026年第1期7篇、第2期8篇、第3期7篇、第4期4篇，共26篇正式论文。",
+        "pending": "不再继续搜集；转入三刊规则、标准示例和测试用例整理。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页重新编号",
+        "markerPosition": "置于相关句子或段落标点之后"
+      },
+      "citation": {
+        "first": "完整列责任者、题名、出版地、出版者、年份和本次页码",
+        "subsequent": "通常保留责任者、题名和本次页码，省略出版地、出版者和年份",
+        "repeatMarkers": "不作为默认方式；以责任者和题名缩略"
+      },
+      "explanatoryNotes": "允许与资料出处合并为复合脚注",
+      "coveredSources": "中外文著作、译著、论文、古籍、档案、报刊、论文集章节",
+      "family": "历史学页下注—每页编号",
+      "conclusion": "规范文件与2026年第1—4期26篇论文相互印证，已达到首批规则资产化条件。",
+      "conventions": [
+        "classical-text",
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "verified_secondary",
+        "aiAuthorship": "forbidden",
+        "citationFormatting": "allowed_auxiliary",
+        "languagePolishing": "allowed_auxiliary",
+        "sourceFabrication": "forbidden",
+        "disclosureRequired": "required",
+        "verifiedAt": "2026-07-18",
+        "source": "https://www.cssn.cn/skgz/bwyc/202503/t20250327_5864568.shtml",
+        "publicManuscriptUpload": "not_confirmed"
+      },
+      "exact": {
+        "summary": "页下注、圈码、每页重新编号；注号置于相关标点之后。首次完整，后续保留责任者、题名和本次页码。",
+        "differences": [
+          "中文专著首次引用保留出版地、出版社和年份。",
+          "再次引用通常省略出版地、出版社和年份。",
+          "复合脚注保留“参见”“不同意见见”等说明文字。"
+        ],
+        "examples": {
+          "bookFirst": "王明：《近代中国史》，北京：中华书局，2020年，第12页。",
+          "bookSubsequent": "王明：《近代中国史》，第48页。",
+          "article": "李华：《区域史研究的新路径》，《历史研究》2025年第2期，第33页。",
+          "foreignBook": "John Smith, *A History of Example*, London: Example Press, 2020, p. 12.",
+          "classical": "司马迁：《史记》卷6《秦始皇本纪》，北京：中华书局，2014年，第245页。",
+          "archive": "《某部关于某事的报告》（1947年6月27日），中国第二历史档案馆藏，档号：原始档号。"
+        }
+      }
+    },
+    {
+      "id": "world-history",
+      "name": "《世界历史》",
+      "aliases": [
+        "世界历史"
+      ],
+      "category": "世界史",
+      "support": "complete",
+      "conversionReady": true,
+      "guideline": {
+        "title": "《世界历史》关于引文注释的规定",
+        "version": "2026年现行规范",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "2026官方规范PDF已取得；既有刊文语料可核验",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "规范全文15页；另有既有《世界历史》引注语料库。",
+        "pending": "不再继续搜集；重点整理非英语文献、FRUS、档案与再次引用测试。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页单独排序",
+        "markerPosition": "统一置于相关句子、词组或段落标点之后"
+      },
+      "citation": {
+        "first": "完整列出责任者、题名、出版地、出版机构、年份和页码",
+        "subsequent": "中文著作再次引用可保留作者、书名和本次页码",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "中外文著作、期刊、论文集章节、档案和机构文件",
+      "family": "历史学页下注—每页编号",
+      "conclusion": "15页现行规范覆盖中外文著作、古籍、档案、转引和电子文献，可进入首批规则资产化。",
+      "conventions": [
+        "archival-record"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      },
+      "exact": {
+        "summary": "页下注、圈码、每页单独排序；注号统一置于相关标点之后。首次完整，后续按文献类型缩略。",
+        "differences": [
+          "外文书名和期刊名使用斜体，篇名使用引号。",
+          "非英语文献优先保留原语种责任方式和题名。",
+          "FRUS按政府出版文件集处理，不按NARA馆藏档案处理。"
+        ],
+        "examples": {
+          "bookFirst": "王明：《世界史研究》，北京：人民出版社，2020年，第12页。",
+          "bookSubsequent": "王明：《世界史研究》，第48页。",
+          "article": "John Smith, “An Example Article,” *Journal of World History*, Vol. 10, No. 2, 2020, pp. 12–14.",
+          "foreignBook": "John Smith, *A History of Example*, London: Example Press, 2020, p. 12.",
+          "classical": "责任者：《古籍名》卷3，实际使用版本，第12页。",
+          "archive": "The National Archives, series/piece, folio, file title, date."
+        }
+      }
+    },
+    {
+      "id": "modern-history-research",
+      "name": "《近代史研究》",
+      "aliases": [
+        "近代史研究"
+      ],
+      "category": "中国近现代史",
+      "support": "complete",
+      "conversionReady": true,
+      "guideline": {
+        "title": "《近代史研究》技术处理规定",
+        "version": "官网现行公开文本；2026-07核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方公开技术处理规定全文已取得",
+        "sources": [
+          "官方页面及用户提供的《近代史研究》技术处理规定全文"
+        ],
+        "additionalEvidence": "规则覆盖全文连续编号、独立注文、古籍方志、中外文档案、网络资料等。",
+        "pending": "不再寻找另一份修订文本；后续只做规则结构化与近期刊文抽样验证。"
+      },
+      "noteSystem": {
+        "placement": "脚注，不用尾注",
+        "numbering": "全文连续编号",
+        "markerPosition": "句中逗号、分号、顿号前；句末标点后"
+      },
+      "citation": {
+        "first": "每条注文独立，按类型完整列出责任者、题名、版本和页码",
+        "subsequent": "省略已确认的出版信息；不使用“前引书”",
+        "repeatMarkers": "明确禁止“同上”“同注①”等"
+      },
+      "explanatoryNotes": "与资料性注释均为独立注文",
+      "coveredSources": "中文著作、古籍、档案、报刊、外文著作与论文",
+      "family": "历史学页下注—全文连续",
+      "conclusion": "数字、标点、普通图书、古籍、档案、外文、网络和特殊史料规则均已取得，可进入首批资产化。",
+      "conventions": [
+        "classical-text",
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      },
+      "exact": {
+        "summary": "脚注、全文连续编号、不用尾注；句中注号在逗号等标点前，句末注号在标点后。每条注文独立。",
+        "differences": [
+          "明确不用“同上”“同注①”和“前引书”。",
+          "同一卷册再次引用省略出版信息；译著再次引用省略译者。",
+          "档案编号依原格式保存。"
+        ],
+        "examples": {
+          "bookFirst": "胡绳：《从鸦片战争到五四运动》上，上海人民出版社1982年版，第45页。",
+          "bookSubsequent": "胡绳：《从鸦片战争到五四运动》上，第48页。",
+          "article": "步平：《改革开放与中国近代史研究》，《近代史研究》2009年第5期。",
+          "foreignBook": "D. H. Perkins, *Agricultural Development in China, 1368–1968* (Chicago: Aldine Publishing Company, 1969), p. 66.",
+          "classical": "光绪《代州志》第3卷，“地理志·物产”，第3页。",
+          "archive": "《傅良佐致国务院电》（1917年9月15日），中国第二历史档案馆藏，北洋档案，1011/5961。"
+        }
+      }
+    },
+    {
+      "id": "journal-004",
+      "name": "《中国史研究》",
+      "aliases": [
+        "中国史研究"
+      ],
+      "category": "中国古代史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《中国史研究》文稿技术规范",
+        "version": "现行性待刊文核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "《中国史研究》文稿技术规范已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "规范文件3页；已替代此前仅有投稿入口的状态。",
+        "pending": "补1—2篇近期刊文核验即可，可后置。"
+      },
+      "noteSystem": {
+        "placement": "待从投稿系统或近期刊文提取",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "古籍、出土文献、地方志、档案、考古材料和现代研究成果",
+      "family": "待归类",
+      "conclusion": "规范文件已经取得，可建立古籍、出土文献和中国古代史基本样式。",
+      "conventions": [
+        "classical-text",
+        "local-gazetteer",
+        "archival-record"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-005",
+      "name": "《史学理论研究》",
+      "aliases": [
+        "史学理论研究"
+      ],
+      "category": "史学理论与史学史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《史学理论研究》注释规范及示例",
+        "version": "页面未标明日期",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方规范已定位",
+        "sources": [
+          "https://lls.cssn.cn/xsqk/xsqk_sxllyj/sxllyj_bjjsgf/"
+        ],
+        "additionalEvidence": "可用近年PDF核对圈码和编号重置方式。",
+        "pending": "确认编号范围；补齐古籍、档案、报刊及再次引用。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；是否每页重置待确认",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "按规范示例完整标注",
+        "subsequent": "待从规范全文整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "说明性脚注用星号，与资料性注释分开",
+      "coveredSources": "中外文研究文献、说明性注释",
+      "family": "历史学页下注—说明注分流",
+      "conclusion": "说明性注释与资料出处分流是本刊的重要特点。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-006",
+      "name": "《抗日战争研究》",
+      "aliases": [
+        "抗日战争研究"
+      ],
+      "category": "抗日战争史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《抗日战争研究》技术处理规定／规范",
+        "version": "2013；官网整理页2016",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方技术规定已定位",
+        "sources": [
+          "https://jds.cssn.cn/xsqk/krzzyj/kwjj_128763/201605/t20160506_5254836.shtml"
+        ],
+        "additionalEvidence": "详细页：https://jds.cssn.cn/xsqk/krzzyj/bkxx_128761/201605/t20160506_5254675.shtml",
+        "pending": "确认编号范围、后续缩略方式和本刊独有差异。"
+      },
+      "noteSystem": {
+        "placement": "脚注",
+        "numbering": "是否全文连续待确认",
+        "markerPosition": "句中逗号等之前；句末标点之后"
+      },
+      "citation": {
+        "first": "各类文献有细化示例",
+        "subsequent": "不用“同上”“同注①”；每条注释独立",
+        "repeatMarkers": "禁止使用"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "档案、报刊、外文著作、论文、历史文件",
+      "family": "历史学页下注—独立注文",
+      "conclusion": "与《近代史研究》存在共同规则，但仍需确认编号范围。",
+      "conventions": [
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-007",
+      "name": "《清史研究》",
+      "aliases": [
+        "清史研究"
+      ],
+      "category": "清史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《清史研究》引文注释规范",
+        "version": "2021-04-15；2025投稿公告继续引用",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方现行规范已定位",
+        "sources": [
+          "https://qsyj.ruc.edu.cn/CN/column/item4.shtml"
+        ],
+        "additionalEvidence": "现行确认：https://qsyj.ruc.edu.cn/CN/news/news21.shtml",
+        "pending": "整理全部文献类型并抽样核对2025—2026刊文。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页单独排序",
+        "markerPosition": "按引文是否完整区分注号位置"
+      },
+      "citation": {
+        "first": "完整列出责任者、责任性质、书名、卷册、出版者、年份、页码",
+        "subsequent": "可省出版者及出版时间",
+        "repeatMarkers": "未见明确禁止"
+      },
+      "explanatoryNotes": "未见单独符号规定",
+      "coveredSources": "一般著作、古籍、地方志、档案、报刊、未刊文献、外文和网络资源",
+      "family": "历史学页下注—每页编号",
+      "conclusion": "官方规范完整，特殊史料覆盖广，适合作为古籍与档案样板。",
+      "conventions": [
+        "classical-text",
+        "local-gazetteer",
+        "archival-record",
+        "historical-periodical",
+        "web-access-copy"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-008",
+      "name": "《史学月刊》",
+      "aliases": [
+        "史学月刊"
+      ],
+      "category": "历史学综合",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《史学月刊》中外文文献注释规则说明",
+        "version": "现行规范文件；2026-07核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "完整中外文注释规则已取得；普通栏目与读史札记样例已核验",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "第二轮反馈含普通论文2篇、“读史札记”1篇。",
+        "pending": "无需继续搜集；后续整理文中夹注与页下注两套输出。"
+      },
+      "noteSystem": {
+        "placement": "普通栏目页下注；“读史札记”“笔谈”文中夹注",
+        "numbering": "页下注每页重新编号",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "完整列责任者、题名、卷册、出版地、出版者、年份和页码",
+        "subsequent": "第二次起省略出版者和时间；译著同时省略译者",
+        "repeatMarkers": "不采用“前引书”；按责任者、题名缩略"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "图书、期刊、报纸、未刊文献、网络资料和外文文献",
+      "family": "历史学页下注—再次引用缩略",
+      "conclusion": "规范全文与3篇近期文章相互核验，栏目差异已经确认。",
+      "conventions": [
+        "historical-newspaper",
+        "web-access-copy"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-009",
+      "name": "《史学集刊》",
+      "aliases": [
+        "史学集刊"
+      ],
+      "category": "历史学综合",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《史学集刊》关于引文注释的规定",
+        "version": "2009-01-01生效；现行性待近刊核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方采编系统规范已定位",
+        "sources": [
+          "https://shxz.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v"
+        ],
+        "additionalEvidence": "官方采编系统同时提供投稿须知和引文规定。",
+        "pending": "核对2009规范在2025—2026刊文中的现行性；整理再次引用。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页单独编号",
+        "markerPosition": "一律置于标点符号之后"
+      },
+      "citation": {
+        "first": "按文献类型完整标注",
+        "subsequent": "规范正文包含各类文献规则，需继续整理后续引用",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "现代著作、析出文献、古籍、方志、报刊、外文文献和档案汇编",
+      "family": "历史学页下注—每页编号",
+      "conclusion": "官方规范非常详细，可作为古籍、方志和外文规则的重要样板。",
+      "conventions": [
+        "classical-text",
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-010",
+      "name": "《史林》",
+      "aliases": [
+        "史林"
+      ],
+      "category": "历史学综合",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "上海社会科学院历史研究所《史林》编辑部关于引文注释的规定（试行）",
+        "version": "刊载于《史林》2021年第1期",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "编辑部《引文注释的规定（试行）》已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "2021年第1期刊载的5页编辑部规则。",
+        "pending": "仅需后续用1—2篇近刊核验，不再人工寻找旧体例。"
+      },
+      "noteSystem": {
+        "placement": "当页脚注；文后不另列参考文献",
+        "numbering": "圈码；每页单独排序",
+        "markerPosition": "待按刊文进一步细化"
+      },
+      "citation": {
+        "first": "待确认",
+        "subsequent": "第二次起省略出版者和时间；译著可省译者",
+        "repeatMarkers": "明确禁止“同上注”“同注①”“同上书”"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "综合历史学文献",
+      "family": "待归类",
+      "conclusion": "规则覆盖古籍、方志、档案、转引、电子文献和英文资料，原先寻找2008体例的任务可取消。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-011",
+      "name": "《安徽史学》",
+      "aliases": [
+        "安徽史学"
+      ],
+      "category": "历史学综合",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《安徽史学》稿件格式规范",
+        "version": "当前官网文本；2026-07核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "稿件格式规范正文已取得；2026刊文样例已核验",
+        "sources": [
+          "用户提供：《安徽史学》稿件格式规范正文"
+        ],
+        "additionalEvidence": "第二轮反馈含2026年刊文1篇，涵盖日文资料。",
+        "pending": "可选补1篇古代史论文，用于古籍和方志样例；不影响当前整理。"
+      },
+      "noteSystem": {
+        "placement": "页下脚注",
+        "numbering": "圈码；每页重新编号",
+        "markerPosition": "句号后、逗号前"
+      },
+      "citation": {
+        "first": "按期刊、著作、报纸、档案和外文类型完整标注",
+        "subsequent": "同一版本首次标版本，后续省略版本信息",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "与引文出处相同方式标注",
+      "coveredSources": "中国史、区域史、社会史及相关研究",
+      "family": "待归类",
+      "conclusion": "规范内容完整，并有1篇2026年论文核验，可直接进入规则整理。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-012",
+      "name": "《史学史研究》",
+      "aliases": [
+        "史学史研究"
+      ],
+      "category": "史学史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "待定位",
+        "version": "待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "published_practice",
+        "sourceStatus": "未找到官方规范；2026年第1—2期5篇刊文惯例已确认",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "覆盖中国史学史、外国史学史和外文文献；另纠正1篇误放南开学报文件夹的文章。",
+        "pending": "长期等待官方规范；当前不再继续人工搜集。"
+      },
+      "noteSystem": {
+        "placement": "页下注（依据近期刊文）",
+        "numbering": "圈码；编号范围按刊文继续记录",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "史学理论、史学史、历史文献学和方志学",
+      "family": "待归类",
+      "conclusion": "已足以建立“刊文惯例版”基础样式，但不能表述为编辑部明文规则。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-013",
+      "name": "《历史档案》",
+      "aliases": [
+        "历史档案"
+      ],
+      "category": "档案与明清史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《历史档案》论文格式、模板",
+        "version": "当前投稿系统使用",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方论文格式与模板已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "已取得可直接使用的Word模板。",
+        "pending": "后续单独整理档案图像、授权和受限材料提示。"
+      },
+      "noteSystem": {
+        "placement": "模板要求参考页下注和档案史料格式",
+        "numbering": "待从模板确认",
+        "markerPosition": "待从模板确认"
+      },
+      "citation": {
+        "first": "应完整标明档案史料出处和页码",
+        "subsequent": "待从模板确认",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "档案史料和文内引文需分别处理",
+      "coveredSources": "档案史料、明清史论文、档案整理和图像",
+      "family": "档案型期刊—模板驱动",
+      "conclusion": "模板覆盖档案、古籍、报刊、未刊材料、外文和再次引用，可建立档案型期刊样式。",
+      "conventions": [
+        "archival-record"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-014",
+      "name": "《中国经济史研究》",
+      "aliases": [
+        "中国经济史研究"
+      ],
+      "category": "经济史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿指南",
+        "version": "当前页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿主页已定位；具体引注细则未公开展开",
+        "sources": [
+          "https://zgjjsy.ndhx.net/"
+        ],
+        "additionalEvidence": "官方页面明确把注释规范作为用稿判断因素。",
+        "pending": "获取格式附件或刊文样例；核对是否每页编号及参考文献要求。"
+      },
+      "noteSystem": {
+        "placement": "注释形式待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "要求直接与间接引文均准确注明出处",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "经济史著作、档案、统计材料、报刊和数据",
+      "family": "待归类",
+      "conclusion": "编辑部高度重视引文准确性，但现有公开页未给出完整样式。",
+      "conventions": [
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-015",
+      "name": "《中国社会经济史研究》",
+      "aliases": [
+        "中国社会经济史研究"
+      ],
+      "category": "社会经济史",
+      "support": "listed",
+      "conversionReady": false,
+      "guideline": {
+        "title": "待定位",
+        "version": "待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "尚未定位可靠的官方规范全文",
+        "sources": [
+          "https://shjjs.juqk.net/"
+        ],
+        "additionalEvidence": "厦门大学文科期刊中心可作为继续查找的官方入口线索。",
+        "pending": "取得厦门大学官方投稿指南；核对注释和参考文献是否并存。"
+      },
+      "noteSystem": {
+        "placement": "待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "社会经济史、区域史、制度史和历史统计",
+      "family": "待归类",
+      "conclusion": "目前来源以转载为主，关于页下注或文末注的说法存在不确定性。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-016",
+      "name": "《中国边疆史地研究》",
+      "aliases": [
+        "中国边疆史地研究"
+      ],
+      "category": "边疆史地",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知／刊内注释说明",
+        "version": "2026改为双月刊",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "现行官方投稿入口已确认；详细规则仍需取得",
+        "sources": [
+          "https://zgbjsdyj.ajcass.com"
+        ],
+        "additionalEvidence": "刊内信息显示2026年改为双月刊；公开线索称采用页下注。",
+        "pending": "下载官方作者指南；核对多语种、档案和再次引用。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "待确认",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "书籍、论文需注明版本、卷数和页码",
+        "subsequent": "待确认",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "边疆史、民族史、历史地理、档案和多语种资料",
+      "family": "历史学页下注—待细化",
+      "conclusion": "现行官方入口已经确认，但现有格式内容仍主要来自刊物信息与转载。",
+      "conventions": [
+        "archival-record"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-017",
+      "name": "《中国历史地理论丛》",
+      "aliases": [
+        "中国历史地理论丛"
+      ],
+      "category": "历史地理",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《中国历史地理论丛》投稿须知",
+        "version": "当前采编系统",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿须知和下载附件已定位",
+        "sources": [
+          "https://zgld.cbpt.cnki.net/EditorCN/PromptPageInfo.aspx?c=1&t=v"
+        ],
+        "additionalEvidence": "下载附件：https://zgld.cbpt.cnki.net/EditorCN/DownloadWebFiles.aspx?fid=776a4bc3-6242-4bc0-9391-6b59deb79b96",
+        "pending": "逐项整理附件；核对地图、图表和地名规范。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页编号（需从附件全文确认）",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "按历史学文献完整标注",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "历史地理文献、方志、古籍、地图和考古材料",
+      "family": "历史学页下注—历史地理",
+      "conclusion": "官方采编系统提供可下载须知，适合进一步整理地图和方志规则。",
+      "conventions": [
+        "classical-text"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-018",
+      "name": "《民国档案》",
+      "aliases": [
+        "民国档案"
+      ],
+      "category": "民国史与档案",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《民国档案》关于引用文献和注释方式的规定",
+        "version": "现行官网页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方引文规定已定位",
+        "sources": [
+          "https://www.shac.net.cn/mgdazz/tgxz/"
+        ],
+        "additionalEvidence": "官方投稿主页：https://mgda.ndhx.net/",
+        "pending": "逐项整理档案、报刊和再次引用规则。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "待从规定全文整理",
+        "markerPosition": "待从规定全文整理"
+      },
+      "citation": {
+        "first": "按著作、档案、报刊等类别完整标注",
+        "subsequent": "待从规定全文整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "题名或内容解释也用首页页下注",
+      "coveredSources": "民国档案、报刊、口述史、私家藏档和外文译档",
+      "family": "档案型期刊—页下注",
+      "conclusion": "官方页面直接公布引用文献和注释方式，适合作为民国档案样板。",
+      "conventions": [
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-019",
+      "name": "《当代中国史研究》",
+      "aliases": [
+        "当代中国史研究"
+      ],
+      "category": "中华人民共和国史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "文献注释技术规范",
+        "version": "当前页面；2026论坛仍引用本刊规范",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿主页已定位；详细技术规范需取得原文",
+        "sources": [
+          "https://ddzgsyj.ndhx.net/"
+        ],
+        "additionalEvidence": "近期官方征稿：https://www.hprc.org.cn/zgqs/202607/t20260716_6059508.html",
+        "pending": "取得技术规范原文；核对政策文件和再次引用细节。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "每页重新编号（近期官方征稿）",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "每条注释应独立、完整",
+        "subsequent": "再次引证一般保留责任者、题名和页码",
+        "repeatMarkers": "不用“同上”“同注①”"
+      },
+      "explanatoryNotes": "说明性文字置页下",
+      "coveredSources": "当代史档案、政策文件、报刊和研究著作",
+      "family": "历史学页下注—每页编号",
+      "conclusion": "近期官方征稿确认使用页下注和每页重排；详细规范仍需从期刊取得。",
+      "conventions": [
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-020",
+      "name": "《中共党史研究》",
+      "aliases": [
+        "中共党史研究"
+      ],
+      "category": "中共党史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知／注释要求",
+        "version": "当前",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方期刊介绍和投稿页已定位",
+        "sources": [
+          "https://www.dswxyjy.org.cn/BIG5/427245/219030/index.html"
+        ],
+        "additionalEvidence": "投稿页：https://zgdsyj.ndhx.net/buy/",
+        "pending": "确认编号范围、党史文献版本要求和再次引用。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "待确认",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "注释顺序一般为作者、书名、出版者、时间和页码",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "党史文献、档案、文件汇编、报刊和研究著作",
+      "family": "党史页下注—待细化",
+      "conclusion": "官方页面确认期刊现状；投稿页明确要求页下注和详细出处。",
+      "conventions": [
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-021",
+      "name": "《敦煌学辑刊》",
+      "aliases": [
+        "敦煌学辑刊"
+      ],
+      "category": "敦煌学",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《敦煌学辑刊》稿件规范",
+        "version": "官方页面现行提供",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "兰州大学官方页面提供稿件规范附件",
+        "sources": [
+          "https://dhxyjs.lzu.edu.cn/col_tszl1/202312/E540140F547FA4620072010A3CAD3B86.htm"
+        ],
+        "additionalEvidence": "页面提供《敦煌學輯刊》稿件規範.docx。",
+        "pending": "下载附件并整理写本编号、古籍版本和再次引用。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "待从附件全文确认",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "要求引文核实、版本精善；古代年号首次出现时括注公元纪年",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "首页信息与正文注文分开处理",
+      "coveredSources": "敦煌文献、古籍、写本、考古、艺术史和多语种材料",
+      "family": "古籍与写本页下注",
+      "conclusion": "官方附件存在，适合建设写本、卷号、残卷和多语种规则。",
+      "conventions": [
+        "classical-text"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-022",
+      "name": "《西域研究》",
+      "aliases": [
+        "西域研究"
+      ],
+      "category": "西域史与中亚研究",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《西域研究》期刊引文注释规定（2026年修订）",
+        "version": "2026修订",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方采编系统已发布2026修订规则",
+        "sources": [
+          "https://xyyj.cbpt.cnki.net/"
+        ],
+        "additionalEvidence": "官方首页列出《期刊引文注释规定（2026年修订）》。",
+        "pending": "下载规则全文并整理中文、英文及非英语文献。"
+      },
+      "noteSystem": {
+        "placement": "待从规则全文摘录",
+        "numbering": "待从规则全文摘录",
+        "markerPosition": "待从规则全文摘录"
+      },
+      "citation": {
+        "first": "要求引文、注释和资料准确；转引须注明出处",
+        "subsequent": "待从规则全文整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "历史、考古、语言、宗教、艺术及多语种西域材料",
+      "family": "多语种历史期刊—2026新规",
+      "conclusion": "规则版本最新且明确，是多语种和转引规则的重要样板。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-023",
+      "name": "《文史》",
+      "aliases": [
+        "文史"
+      ],
+      "category": "古典文史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《文史》撰写格式",
+        "version": "待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "《文史》撰写格式已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "已替代此前仅有第三方线索的状态。",
+        "pending": "补少量近期刊文验证即可，可后置。"
+      },
+      "noteSystem": {
+        "placement": "待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "古籍、出土文献、语言文字、文献考证",
+      "family": "待归类",
+      "conclusion": "古籍整理本、刻本、影印本和叶码规则已有依据。",
+      "conventions": [
+        "classical-text"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-024",
+      "name": "《中国农史》",
+      "aliases": [
+        "中国农史"
+      ],
+      "category": "农业史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知",
+        "version": "现行性待核验",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "公开投稿说明较一致；官方细则入口仍需确认",
+        "sources": [
+          "https://zgls.juqk.net/"
+        ],
+        "additionalEvidence": "公开说明一致强调当页脚注和完整注释项目。",
+        "pending": "寻找南京农业大学或正式采编系统；核对参考文献表。"
+      },
+      "noteSystem": {
+        "placement": "当页脚注",
+        "numbering": "编号方式待确认",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "注释需包含作者、译者、题名、出版单位、时间、期号和页码",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "农史著作、地方志、古籍、统计材料、网络资料",
+      "family": "历史学页下注—农史",
+      "conclusion": "注释要求较清楚，但现有公开页的官方属性仍需进一步确认。",
+      "conventions": [
+        "classical-text",
+        "local-gazetteer",
+        "web-access-copy"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-025",
+      "name": "《华侨华人历史研究》",
+      "aliases": [
+        "华侨华人历史研究"
+      ],
+      "category": "华侨华人史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《华侨华人历史研究》投稿须知",
+        "version": "2026年第2期",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "2026年第2期投稿须知已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "材料年份较新，优先级高于旧转载说明。",
+        "pending": "后续核对是否完全继承《中国社会科学》全部细则。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页编号（需从正式附件确认）",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "按完整出处标注",
+        "subsequent": "据公开说明参照《中国社会科学》规则",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "题注和作者简介也用脚注",
+      "coveredSources": "华侨史、移民史、侨乡研究、报刊、档案和口述史",
+      "family": "社科院式页下注—专门史",
+      "conclusion": "已取得较新的正式投稿须知，可整理侨史、移民史、档案与口述史引用。",
+      "conventions": [
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-026",
+      "name": "《中国藏学》",
+      "aliases": [
+        "中国藏学"
+      ],
+      "category": "藏学与民族史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知",
+        "version": "当前",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿主页已定位；注释与参考文献关系待核验",
+        "sources": [
+          "https://zgcx.ndhx.net/"
+        ],
+        "additionalEvidence": "公开说明存在两种表述，必须以官方模板和近期刊文为准。",
+        "pending": "取得现行格式模板；核对文后注、脚注和参考文献的分工。"
+      },
+      "noteSystem": {
+        "placement": "脚注与文后参考文献并存的可能性较高",
+        "numbering": "待确认",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "引文须准确注明出处",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "相关说明可用脚注",
+      "coveredSources": "藏族历史、宗教、语言、文献档案、民族学资料",
+      "family": "注释与参考文献分离型",
+      "conclusion": "公开说明显示可能采用文后参考文献并保留脚注，需要从现行模板确认。",
+      "conventions": [
+        "archival-record"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-027",
+      "name": "《历史教学问题》",
+      "aliases": [
+        "历史教学问题"
+      ],
+      "category": "历史研究与教学",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知",
+        "version": "现行性待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "投稿入口和规则线索已定位",
+        "sources": [
+          "https://lsjxwt.juqk.net/"
+        ],
+        "additionalEvidence": "公开说明一致称使用页下注、每页从①开始。",
+        "pending": "定位华东师大正式采编页面；整理注释与参考文献的关系。"
+      },
+      "noteSystem": {
+        "placement": "页下注，不用尾注",
+        "numbering": "圈码；每页重新编号",
+        "markerPosition": "紧随需注释内容右上角"
+      },
+      "citation": {
+        "first": "参照GB/T 7714并提供完整出处",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "说明性内容也用脚注",
+      "coveredSources": "中国史、世界史、历史教育及教学史料",
+      "family": "页下注—GB/T混合型",
+      "conclusion": "注释位置和编号方式较清楚，但正式官方页面仍需确认。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-028",
+      "name": "《中国社会科学》",
+      "aliases": [
+        "中国社会科学"
+      ],
+      "category": "综合人文社会科学",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "中国社会科学杂志社关于引文注释的规定",
+        "version": "2025-11发布；2026-01-01生效",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "2026现行官方规范已定位",
+        "sources": [
+          "https://sscp.cssn.cn/tsgpt/202510/t20251031_5922424.shtml"
+        ],
+        "additionalEvidence": "PDF：https://sscp.cssn.cn/tsgpt/202510/W020260609553247288896.pdf",
+        "pending": "逐项摘录全部类型；确认旗下期刊的继承范围。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页单独编号",
+        "markerPosition": "一般置于标点之后"
+      },
+      "citation": {
+        "first": "责任者、题名、出版地点、出版者、时间和页码",
+        "subsequent": "一般保留责任者、题名和页码，按类型省略",
+        "repeatMarkers": "按具体类型规则"
+      },
+      "explanatoryNotes": "待整理",
+      "coveredSources": "中外文著作、古籍、档案、报刊、转引、电子资源、日文资料",
+      "family": "社科院式页下注—每页编号",
+      "conclusion": "版本清楚、覆盖全面，可作为综合人文社科参照，但不能自动覆盖其他刊物。",
+      "conventions": [
+        "classical-text",
+        "archival-record",
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "verified_official",
+        "aiAuthorship": "forbidden",
+        "citationFormatting": "allowed_auxiliary",
+        "languagePolishing": "allowed_auxiliary",
+        "sourceFabrication": "forbidden",
+        "disclosureRequired": "required",
+        "verifiedAt": "2026-07-18",
+        "source": "https://sscp.cssn.cn/xxgk/202505/t20250515_5874136.shtml",
+        "publicManuscriptUpload": "forbidden"
+      }
+    },
+    {
+      "id": "journal-029",
+      "name": "《文史哲》",
+      "aliases": [
+        "文史哲"
+      ],
+      "category": "综合人文学术",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《文史哲》撰稿格式",
+        "version": "待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "《文史哲》撰稿格式已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "规范文件3页。",
+        "pending": "抽样核对近期刊文即可，不再寻找投稿指南。"
+      },
+      "noteSystem": {
+        "placement": "近期刊文可见脚注；投稿要求待官方确认",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "哲学、文学、历史与综合人文文献",
+      "family": "待归类",
+      "conclusion": "页下注、注号位置、再次引用、古籍、档案及英文日文规则均可整理。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-030",
+      "name": "《学术月刊》",
+      "aliases": [
+        "学术月刊"
+      ],
+      "category": "综合人文社会科学",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《学术月刊》关于引文注释的规定",
+        "version": "官网现行页面；投稿指南引用GB/T 7714-2025",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿指南和引文规定均已定位",
+        "sources": [
+          "https://www.xsyk021.com/news/xinxigonggao/1055db2b-1eae-43f9-a385-53903b8e83b7.htm"
+        ],
+        "additionalEvidence": "投稿指南：https://www.xsyk021.com/news/tougaozhinan.htm",
+        "pending": "整理再次引用、电子文献和2025国标变化。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页单独排序",
+        "markerPosition": "统一置于相关标点之后"
+      },
+      "citation": {
+        "first": "责任者、题名、出版地、出版者、时间和页码",
+        "subsequent": "按规范省略，需逐类整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "中文、外文、电子文献及综合人文社科资料",
+      "family": "综合页下注—每页编号",
+      "conclusion": "官方规则完整，是综合期刊与国家标准结合的典型样板。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-031",
+      "name": "《社会科学战线》",
+      "aliases": [
+        "社会科学战线"
+      ],
+      "category": "综合人文社会科学",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《社会科学战线》投稿格式要求",
+        "version": "当前",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "投稿格式要求DOCX已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "已取得原先投稿指南提到的格式材料。",
+        "pending": "整理综合学科中历史论文的适用范围。"
+      },
+      "noteSystem": {
+        "placement": "脚注（官方说明）",
+        "numbering": "待从附件确认",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "要求引文与注释核对原文、准确无误",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "哲学、文学、历史、政治、社会学及经济史等",
+      "family": "综合脚注—附件驱动",
+      "conclusion": "规范覆盖古籍、档案、转引、网络资料、英文和日文，可升级为完整规则资料。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-032",
+      "name": "《开放时代》",
+      "aliases": [
+        "开放时代"
+      ],
+      "category": "综合社会科学",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《开放时代》投稿体例",
+        "version": "官网现行页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿须知已定位",
+        "sources": [
+          "https://www.opentimes.cn/html/About/Tips/index.html"
+        ],
+        "additionalEvidence": "官方页面提供《开放时代》投稿体例PDF入口。",
+        "pending": "下载投稿体例；整理田野调查、网络资料和再次引用。"
+      },
+      "noteSystem": {
+        "placement": "文末注（Word尾注）",
+        "numbering": "阿拉伯数字连续编号，不加圆圈",
+        "markerPosition": "正文上标位置待模板核对"
+      },
+      "citation": {
+        "first": "按投稿体例完整列出处",
+        "subsequent": "待从投稿体例PDF整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "与资料性注释统一置文末",
+      "coveredSources": "社会科学著作、报刊、网络资料及田野材料",
+      "family": "文末注—全文连续",
+      "conclusion": "明确要求使用Word尾注，是与历史学页下注差异最大的样板之一。",
+      "conventions": [
+        "historical-periodical",
+        "web-access-copy"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-033",
+      "name": "《江海学刊》",
+      "aliases": [
+        "江海学刊"
+      ],
+      "category": "综合人文社会科学",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《江海学刊》注释体例",
+        "version": "现行性待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "《江海学刊》注释体例已取得",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "规范文件已取得。",
+        "pending": "后续用近期刊文核对文末注、编号及实际排版。"
+      },
+      "noteSystem": {
+        "placement": "文末注",
+        "numbering": "连续编号（待模板确认）",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "按模板完整标注",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "与资料出处统一放在文末",
+      "coveredSources": "哲学、史学、文学、社会学、法学等",
+      "family": "文末注—模板驱动",
+      "conclusion": "中文、外文与再次引用均有说明，原先模板缺口已补齐。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-034",
+      "name": "《探索与争鸣》",
+      "aliases": [
+        "探索与争鸣"
+      ],
+      "category": "综合人文社会科学",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "编辑部公告／引文注释要求",
+        "version": "官网现行公告",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方编辑部公告已定位",
+        "sources": [
+          "https://www.tsyzm.cn/CN/column/item72.shtml"
+        ],
+        "additionalEvidence": "官方公告说明结合GB/T 7714-2015执行。",
+        "pending": "确认注文具体位置；取得完整模板并核对2026刊文。"
+      },
+      "noteSystem": {
+        "placement": "页下注（按官方说明推定）",
+        "numbering": "正文上标圈码",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "中外著作、论文、报刊和网络资料须清晰规范标注",
+        "subsequent": "格式参照《中国社会科学》",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "综合人文社科文献",
+      "family": "社科院式页下注—参考中社科",
+      "conclusion": "官方明确规定引文注释用上标圈码，并参考《中国社会科学》。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-035",
+      "name": "《华东师范大学学报（哲学社会科学版）》",
+      "aliases": [
+        "华东师范大学学报（哲学社会科学版）"
+      ],
+      "category": "高校哲社学报",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《综合性期刊文献引证技术规范》",
+        "version": "官网仍提供；投稿须知页面2011",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方引证规范已定位，但页面较旧",
+        "sources": [
+          "https://xbzs.ecnu.edu.cn/journalx_skb/basicinfo/viewHtmlFile.action?id=8"
+        ],
+        "additionalEvidence": "投稿须知：https://xbzs.ecnu.edu.cn/CN/column/item5.shtml",
+        "pending": "用2024—2026刊文核验两种体例是否仍在使用。"
+      },
+      "noteSystem": {
+        "placement": "可选页下注“注释”体例或“著者—出版年”体例",
+        "numbering": "按所选体例",
+        "markerPosition": "待从规范全文整理"
+      },
+      "citation": {
+        "first": "注释体例完整列出处；著者—出版年在正文括注",
+        "subsequent": "按所选体例",
+        "repeatMarkers": "按所选体例"
+      },
+      "explanatoryNotes": "著者—出版年体例仍可用页下注解释",
+      "coveredSources": "综合人文社科文献",
+      "family": "双轨制—注释或著者年份",
+      "conclusion": "首批中少数明确允许两种引证体例的期刊，适合跨体例转换研究。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-036",
+      "name": "《北京大学学报（哲学社会科学版）》",
+      "aliases": [
+        "北京大学学报（哲学社会科学版）"
+      ],
+      "category": "高校哲社学报",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "注释体例",
+        "version": "官网现行入口",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方网站提供投稿须知与注释体例入口",
+        "sources": [
+          "https://journal.pku.edu.cn/"
+        ],
+        "additionalEvidence": "官网首页直接提供“投稿须知”“注释体例”入口。",
+        "pending": "逐项提取人文学科与社会科学两套规则。"
+      },
+      "noteSystem": {
+        "placement": "按学科可采用页下注或注释与参考文献分开",
+        "numbering": "按所选体例",
+        "markerPosition": "待从官方体例全文整理"
+      },
+      "citation": {
+        "first": "人文学科多采用完整页下注",
+        "subsequent": "社会科学可采用著者—出版年或参考文献制度",
+        "repeatMarkers": "按所选体例"
+      },
+      "explanatoryNotes": "注释与参考文献可分开",
+      "coveredSources": "哲学、文学、历史、法学、社会学等",
+      "family": "学科差异型—多体例",
+      "conclusion": "官方主页明确单列“注释体例”，是研究学科差异的重要样板。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-037",
+      "name": "《复旦学报（社会科学版）》",
+      "aliases": [
+        "复旦学报（社会科学版）"
+      ],
+      "category": "高校哲社学报",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知／文献引证体例",
+        "version": "现行性待官方确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "尚未定位官方公开体例全文；刊物规则线索较一致",
+        "sources": [
+          "https://fdxbshkxb.fabiao.com/"
+        ],
+        "additionalEvidence": "公开规则特别强调非直接引文加“参见”、转引须注明来源。",
+        "pending": "定位复旦大学官方期刊页；核对编号、再次引用和转引规则。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；编号范围待确认",
+        "markerPosition": "相关文字或标点右上角"
+      },
+      "citation": {
+        "first": "诠释性注解和文献出处均以页下注呈现",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "不与资料出处分开",
+      "coveredSources": "综合人文社科文献、转引资料",
+      "family": "高校学报页下注—统一注文",
+      "conclusion": "多项公开资料一致指向统一页下注，但仍需找到复旦官方页面。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-038",
+      "name": "《南京大学学报（哲学·人文科学·社会科学）》",
+      "aliases": [
+        "南京大学学报（哲学·人文科学·社会科学）"
+      ],
+      "category": "高校哲社学报",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知及2008编排规范",
+        "version": "2008起实行；当前投稿页仍引用",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "未取得统一历史学规范；2025—2026年6篇历史论文惯例已确认",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "覆盖古代史、近现代史、海洋史和思想史。",
+        "pending": "等待官方学科体例；目前不再继续人工搜集。"
+      },
+      "noteSystem": {
+        "placement": "历史学论文采用页下注（依据刊文）",
+        "numbering": "圈码；具体重置方式按样例继续记录",
+        "markerPosition": "待从规范全文整理"
+      },
+      "citation": {
+        "first": "人文学科和社会科学分别处理",
+        "subsequent": "按学科规范",
+        "repeatMarkers": "按学科规范"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "哲学、文学、历史、社会学、法学、经济学",
+      "family": "学科差异型—多体例",
+      "conclusion": "该刊尊重学科差异，历史学栏目可建立刊文惯例版，不宜假设全刊统一格式。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-039",
+      "name": "《南开学报（哲学社会科学版）》",
+      "aliases": [
+        "南开学报（哲学社会科学版）"
+      ],
+      "category": "高校哲社学报",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《南开学报》引文注释格式说明",
+        "version": "当前",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "lead_only",
+        "sourceStatus": "官网当前无法访问；已收集约23篇有效历史论文惯例",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "共24个PDF，其中1篇《辽朝史官体系…》实际属于《史学史研究》，有效南开样例约23篇。",
+        "pending": "等待官网恢复或编辑部规范；目前不再继续下载。"
+      },
+      "noteSystem": {
+        "placement": "历史学论文采用页下注（依据刊文）",
+        "numbering": "圈码；实际样例已覆盖多方向",
+        "markerPosition": "待确认"
+      },
+      "citation": {
+        "first": "资料、数据和引文须注明出处、版本及页码",
+        "subsequent": "待从格式说明整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待确认",
+      "coveredSources": "综合人文社科文献",
+      "family": "高校学报页下注—待细化",
+      "conclusion": "样本远超最低要求，可建立历史学栏目刊文惯例版，但仍不称为官方明文规则。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-040",
+      "name": "《山东大学学报（哲学社会科学版）》",
+      "aliases": [
+        "山东大学学报（哲学社会科学版）"
+      ],
+      "category": "高校哲社学报",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿格式规范",
+        "version": "官网现行页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿格式规范已定位",
+        "sources": [
+          "https://www.journal.sdu.edu.cn/tgzn/tggsgf.htm"
+        ],
+        "additionalEvidence": "另有2025年生成式AI使用规范。",
+        "pending": "逐项整理文献类型、再次引用和参考文献要求。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "每页编号",
+        "markerPosition": "多数情况下置于标点之前；具体按官方规则"
+      },
+      "citation": {
+        "first": "按文献类型完整标注",
+        "subsequent": "待从规范全文逐类整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "与资料性注释在页下注中处理",
+      "coveredSources": "综合人文社科文献",
+      "family": "高校学报页下注—注号位置特殊",
+      "conclusion": "注号位置与部分历史学期刊明显不同，是期刊差异转换的重要样板。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-041",
+      "name": "《文献》",
+      "aliases": [
+        "文献"
+      ],
+      "category": "文献学与古籍",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《文献》杂志稿约",
+        "version": "国家图书馆当前公开页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方稿约已定位",
+        "sources": [
+          "https://www.nlc.cn/pcab/zy/wx/wx-gy/index.shtml"
+        ],
+        "additionalEvidence": "稿约明确给出古籍原本格式，并规定外文书刊名使用斜体。",
+        "pending": "继续核对注号位置、复合脚注及档案类材料。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页连续编号",
+        "markerPosition": "待进一步核对"
+      },
+      "citation": {
+        "first": "专著、论文、古籍原本均有完整示例",
+        "subsequent": "再次引用可省略出版信息，仅列作者、题名和页码",
+        "repeatMarkers": "未使用“同上”作为默认缩略"
+      },
+      "explanatoryNotes": "引文出处和解释性文字均用页下注",
+      "coveredSources": "古籍原本、刻本、善本、古籍整理本、期刊论文、外文文献",
+      "family": "古籍文献页下注—每页编号",
+      "conclusion": "官方稿约非常完整，尤其适合提取原刻本、索书号、叶码和外文斜体规则。",
+      "conventions": [
+        "classical-text",
+        "early-printed-book"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-042",
+      "name": "《古代文明》",
+      "aliases": [
+        "古代文明"
+      ],
+      "category": "世界古代史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《古代文明》征稿启事",
+        "version": "2021官方征稿；现行性需核对",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方征稿启事已定位；完整注释规则未定位",
+        "sources": [
+          "https://yzwmyjy.nenu.edu.cn/info/1064/1592.htm"
+        ],
+        "additionalEvidence": "第三方页面关于参考文献制的说法与历史学期刊惯例可能冲突，不采用为正式结论。",
+        "pending": "取得现行稿件规范；抽取3—5篇2025—2026年刊文。"
+      },
+      "noteSystem": {
+        "placement": "待从刊文和完整规范确认",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "西亚、北非、地中海、欧洲、中亚、东亚古代文明及原始文献",
+      "family": "世界古代史—待归类",
+      "conclusion": "官方征稿范围和审稿说明清楚，但引文注释样式尚未取得。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-043",
+      "name": "《国际汉学》",
+      "aliases": [
+        "国际汉学"
+      ],
+      "category": "海外汉学与中外交流",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《国际汉学》正文体例及注释方法",
+        "version": "现行官方页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿须知和体例页面已定位",
+        "sources": [
+          "https://gjhe.cbpt.cnki.net/EditorH2N/PromptPageInfo.aspx?c=1&t=v"
+        ],
+        "additionalEvidence": "北外官方投稿指南：https://iics.bfsu.edu.cn/gjhx/tgzn.htm",
+        "pending": "整理西文、日文、韩文和译稿的完整格式。"
+      },
+      "noteSystem": {
+        "placement": "页下脚注",
+        "numbering": "每页重新编号",
+        "markerPosition": "待从体例全文整理"
+      },
+      "citation": {
+        "first": "按文献类型完整标注",
+        "subsequent": "待从体例全文整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "说明性内容仍使用页下注",
+      "coveredSources": "中外文著作、海外汉学文献、译稿、非英语文献",
+      "family": "多语种页下注—每页编号",
+      "conclusion": "官方明确采用页下注和每页重新编号，是海外汉学与多语种引用的重要样板。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-044",
+      "name": "《中国史研究动态》",
+      "aliases": [
+        "中国史研究动态"
+      ],
+      "category": "中国古代史动态与综述",
+      "support": "listed",
+      "conversionReady": false,
+      "guideline": {
+        "title": "待定位",
+        "version": "当前期刊信息已确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "权威期刊信息已定位；官方引注规范未定位",
+        "sources": [
+          "https://www.ncpssd.org/journal/details.aspx?gch=81744X&langType=1&nav=1"
+        ],
+        "additionalEvidence": "现有公开页面显示其为中国古代史研究动态类专业期刊。",
+        "pending": "寻找编辑部或采编平台；抽取综述、书评和书讯格式。"
+      },
+      "noteSystem": {
+        "placement": "待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "研究综述、学术动态、书评书讯、中国古代史研究信息",
+      "family": "综述动态型—待归类",
+      "conclusion": "期刊身份和研究范围已经确认，但尚未找到可公开核验的引注规则。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-045",
+      "name": "《经济社会史评论》",
+      "aliases": [
+        "经济社会史评论"
+      ],
+      "category": "经济社会史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《经济社会史评论》编辑与注释规范（2025）",
+        "version": "2025-03-27",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "2025官方编辑与注释规范已定位",
+        "sources": [
+          "https://eshistory.tjnu.edu.cn/info/1565/6633.htm"
+        ],
+        "additionalEvidence": "官方征稿页亦明确采用页下注。",
+        "pending": "完整摘录再次引用、档案、网络资料和外文标点规则。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；每页单独编号",
+        "markerPosition": "待从全文逐项整理"
+      },
+      "citation": {
+        "first": "责任者、题名、出版地、出版者、年份和页码等完整列出",
+        "subsequent": "需继续从规范中提取各类再次引用规则",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "内容性注释中的引文与资料性注释相同",
+      "coveredSources": "普通图书、析出文献、古籍、档案、外文、网络资料、转引",
+      "family": "历史学页下注—每页编号",
+      "conclusion": "官方规范覆盖面极广，包含古籍、档案、外文、转引和内容性注释，优先级很高。",
+      "conventions": [
+        "classical-text",
+        "archival-record",
+        "web-access-copy"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-046",
+      "name": "《中国科技史杂志》",
+      "aliases": [
+        "中国科技史杂志"
+      ],
+      "category": "中国科技史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知／稿约",
+        "version": "官方门户现行页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方期刊门户和稿约已定位；详细引文规则仍需整理",
+        "sources": [
+          "https://zgks.cbpt.cnki.net/portal"
+        ],
+        "additionalEvidence": "官方旧稿约页面包含外文人名、古地名等统一要求。",
+        "pending": "取得参考文献和注释专门规定；核对是否采用脚注或文后参考文献。"
+      },
+      "noteSystem": {
+        "placement": "待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "要求引文和史料准确，外文人名首次出现附原文",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "中国近现代科技史料、科技人物、机构史、口述史和中外科技交流",
+      "family": "科技史—待归类",
+      "conclusion": "官方门户存在，但当前已取得材料主要是稿件结构和文字规范，尚不足以完成引注转换。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-047",
+      "name": "《自然科学史研究》",
+      "aliases": [
+        "自然科学史研究"
+      ],
+      "category": "自然科学史与科技史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《自然科学史研究》稿约／参考文献和注释撰稿要求",
+        "version": "2021年起执行",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方稿约及参考文献入口已定位",
+        "sources": [
+          "https://www.ihns.ac.cn/xsqk/zrkxsyj/202212/t20221207_6570759.html"
+        ],
+        "additionalEvidence": "期刊简介列出“参考文献和注释撰稿要求”入口。",
+        "pending": "取得专门引用要求全文；确认注释位置、编号及GB/T字段。"
+      },
+      "noteSystem": {
+        "placement": "页下注（待专门规定最终确认）",
+        "numbering": "圈码；具体范围待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "按照专门参考文献与注释要求处理",
+        "subsequent": "待从专门规定整理",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "解释性注释与文献体系需分开核对",
+      "coveredSources": "科学技术史、学科史、科技史理论、评论和书评",
+      "family": "科技史—注释与参考文献分层",
+      "conclusion": "官方稿约和专门引用规则入口均已确认，适合研究科技史中脚注与参考文献的分工。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-048",
+      "name": "《东南文化》",
+      "aliases": [
+        "东南文化"
+      ],
+      "category": "考古文博与文化遗产",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿说明／文章基本格式",
+        "version": "官网现行页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "南京博物院官方期刊网站已定位；注释细则未定位",
+        "sources": [
+          "https://dnwh.njmuseum.com/"
+        ],
+        "additionalEvidence": "官网要求参照本刊文章基本格式投稿。",
+        "pending": "下载近期PDF；整理考古报告、器物、图版和博物馆藏品引用。"
+      },
+      "noteSystem": {
+        "placement": "待从近期刊文和模板确认",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "考古、文物、博物馆学、文化遗产、东南地区历史文化",
+      "family": "考古文博型—待归类",
+      "conclusion": "官方投稿入口已经确认，但尚未取得明确的引文注释模板。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-049",
+      "name": "《历史教学》",
+      "aliases": [
+        "历史教学"
+      ],
+      "category": "历史教育与教学史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知",
+        "version": "现行官方系统",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿系统已定位",
+        "sources": [
+          "https://qk.tjcbcm.com/lsjx/"
+        ],
+        "additionalEvidence": "该规则扩展了图像、地图和教材引用场景。",
+        "pending": "确认编号方式、再次引用和上下半月版的差异。"
+      },
+      "noteSystem": {
+        "placement": "脚注",
+        "numbering": "待从系统或模板确认",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "所有引用均须出注，教材、课标、地图和图片也须注明来源",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "解释性内容和资料出处均可用脚注",
+      "coveredSources": "历史教育、教材、课程标准、地图、图片和教学资料",
+      "family": "历史教育脚注型",
+      "conclusion": "官方系统明确要求使用Word脚注，并要求地图注明有效审图号。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-050",
+      "name": "《历史评论》",
+      "aliases": [
+        "历史评论"
+      ],
+      "category": "历史评论与史学理论",
+      "support": "listed",
+      "conversionReady": false,
+      "guideline": {
+        "title": "待定位",
+        "version": "创刊后现行规则待确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方刊物信息已确认；投稿和注释规范未定位",
+        "sources": [
+          "https://www.cssn.cn/skgz/bwyc/202506/t20250625_5883186.shtml"
+        ],
+        "additionalEvidence": "第三方投稿网站不作为注释规则证据。",
+        "pending": "定位中国历史研究院或编辑部投稿入口；抽取近两年文章。"
+      },
+      "noteSystem": {
+        "placement": "待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "历史理论、学术评论、史学热点和历史认识",
+      "family": "评论型—待归类",
+      "conclusion": "能够确认刊物及编辑部活动，但网络上的方括号参考文献说法缺乏官方依据。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-051",
+      "name": "《世界历史评论》",
+      "aliases": [
+        "世界历史评论"
+      ],
+      "category": "世界史评论与全球史",
+      "support": "listed",
+      "conversionReady": false,
+      "guideline": {
+        "title": "期刊介绍／投稿邮箱",
+        "version": "2019年起季刊",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "上海师范大学官方期刊介绍已定位；注释规范未定位",
+        "sources": [
+          "https://renwen.shnu.edu.cn/23/a4/c30172a795556/page.htm"
+        ],
+        "additionalEvidence": "上海师范大学期刊介绍：https://www.shnu.edu.cn/ed/1f/c244a60703/page.htm",
+        "pending": "取得投稿规范；确认其期刊/辑刊属性和CSSCI身份。"
+      },
+      "noteSystem": {
+        "placement": "待从刊文确认",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "世界史、全球史、史学理论、跨国与跨区域研究",
+      "family": "世界史评论型—待归类",
+      "conclusion": "官方信息确认其为世界史学术季刊，但是否属于当前CSSCI目录及具体注释规则均需另行核验。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-052",
+      "name": "《军事历史研究》",
+      "aliases": [
+        "军事历史研究"
+      ],
+      "category": "军事史",
+      "support": "listed",
+      "conversionReady": false,
+      "guideline": {
+        "title": "待定位",
+        "version": "当前期刊信息已确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "权威数据库确认期刊身份；官方投稿规范未定位",
+        "sources": [
+          "https://ncpssd.cn/journal/details?gch=83221X&langType=1&nav=1&num=3&years=2024"
+        ],
+        "additionalEvidence": "中国历史研究院转载文章可用于抽取刊成样式。",
+        "pending": "寻找国防大学或编辑部正式投稿规范。"
+      },
+      "noteSystem": {
+        "placement": "公开线索称页下注",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "引用书刊、报刊和网络资料须提供完整出处",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "战争史、军事制度史、军事思想史、军事文化和口述军史",
+      "family": "军事史—待归类",
+      "conclusion": "期刊身份能够确认，但现有格式材料多来自非官方页面，暂不形成确定转换规则。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-053",
+      "name": "《外国问题研究》",
+      "aliases": [
+        "外国问题研究"
+      ],
+      "category": "区域国别与外国史",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《外国问题研究》投稿须知",
+        "version": "官方现行页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "东北师范大学官方投稿须知已定位",
+        "sources": [
+          "https://rbyjs.nenu.edu.cn/qkzz/tgxz.htm"
+        ],
+        "additionalEvidence": "官方页面明确未公开资料一般不宜引用。",
+        "pending": "核对现行刊文是否仍执行该规则；整理页码在正文中的写法。"
+      },
+      "noteSystem": {
+        "placement": "文后参考文献；解释性注释页下注",
+        "numbering": "参考文献按正文出现顺序用方括号编号",
+        "markerPosition": "说明性注解用圈码页下注"
+      },
+      "citation": {
+        "first": "文后按GB/T式列出期刊、书籍、报纸和论文集",
+        "subsequent": "重复引用的具体页码可在正文标注",
+        "repeatMarkers": "不以“同上”体系处理"
+      },
+      "explanatoryNotes": "解释说明使用圈码页下注",
+      "coveredSources": "外国史、区域国别、日本史、欧美研究、报刊和论文集",
+      "family": "参考文献＋解释性脚注双轨制",
+      "conclusion": "该刊不是传统历史学全注释制，而是文后参考文献与页下注解释并存，值得单独建模。",
+      "conventions": [
+        "historical-periodical"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-054",
+      "name": "《盐业史研究》",
+      "aliases": [
+        "盐业史研究"
+      ],
+      "category": "盐业史与经济史",
+      "support": "listed",
+      "conversionReady": false,
+      "guideline": {
+        "title": "待定位",
+        "version": "当前期刊信息已确认",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "期刊身份和官方网址线索已确认；官方注释规范未定位",
+        "sources": [
+          "https://www.ihns.ac.cn/njgsz/zcbm/lytsg/zydh/kjsqkdh/zwqk/202311/t20231108_6930382.html"
+        ],
+        "additionalEvidence": "该页面提供官方网址线索：http://www.zgshm.cn/",
+        "pending": "取得自贡市盐业历史博物馆或期刊编辑部正式稿约。"
+      },
+      "noteSystem": {
+        "placement": "待核对",
+        "numbering": "待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "待核对",
+        "subsequent": "待核对",
+        "repeatMarkers": "待核对"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "盐业史、盐政、盐商、盐区社会、工业遗产和技术史",
+      "family": "经济史专门刊—待归类",
+      "conclusion": "可以确认其专业方向，但目前的CSSCI扩展版和投稿格式信息主要来自第三方，需要回溯官方原件。",
+      "conventions": [],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-055",
+      "name": "《中国地方志》",
+      "aliases": [
+        "中国地方志"
+      ],
+      "category": "方志学与地方史",
+      "support": "basic",
+      "conversionReady": false,
+      "guideline": {
+        "title": "投稿须知",
+        "version": "当前官方投稿系统",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "未取得期刊自身模板；2026年第3期5篇论文惯例已确认",
+        "sources": [
+          "本地核验材料（不随公开包发布）"
+        ],
+        "additionalEvidence": "样例覆盖旧志、方志史料、修志活动和志书编纂研究。",
+        "pending": "可选补另一期1篇；不影响当前停止人工搜集。"
+      },
+      "noteSystem": {
+        "placement": "页下注（依据刊文）",
+        "numbering": "圈码；具体重置方式按样例记录",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "著作和论文需完整列出责任者、题名、出版或刊期及页码",
+        "subsequent": "待核对",
+        "repeatMarkers": "待确认"
+      },
+      "explanatoryNotes": "说明性内容页下注",
+      "coveredSources": "地方志、地方史、方志编纂、区域文献和图像",
+      "family": "方志页下注—每页编号",
+      "conclusion": "已能建立地方志期刊的刊文惯例版，但不能以学术年会格式代替期刊明文规则。",
+      "conventions": [
+        "local-gazetteer"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    },
+    {
+      "id": "journal-056",
+      "name": "《中国典籍与文化》",
+      "aliases": [
+        "中国典籍与文化"
+      ],
+      "category": "古籍文献与传统文化",
+      "support": "complete",
+      "conversionReady": false,
+      "guideline": {
+        "title": "《中国典籍与文化》投稿须知／文稿技术规范",
+        "version": "官方现行页面",
+        "verifiedAt": "2026-07-18",
+        "evidenceType": "official_or_mixed",
+        "sourceStatus": "官方投稿须知和技术规范已定位",
+        "sources": [
+          "https://gwh.pku.edu.cn/zbkw/tgxz.htm"
+        ],
+        "additionalEvidence": "官方简介：https://gwh.pku.edu.cn/zbkw/zgdjywh_jj.htm",
+        "pending": "补齐注号位置、古籍版本与文献类型的全部示例。"
+      },
+      "noteSystem": {
+        "placement": "页下注",
+        "numbering": "圈码；编号范围待核对",
+        "markerPosition": "待核对"
+      },
+      "citation": {
+        "first": "中文、日文、韩文和西文材料均有示例",
+        "subsequent": "重复引用只列题名和页码，不用“上同”",
+        "repeatMarkers": "不用“上同”简略"
+      },
+      "explanatoryNotes": "待核对",
+      "coveredSources": "古籍、文献学、海外汉籍、日文韩文文献和西文论著",
+      "family": "古籍文献页下注—重复引用缩略",
+      "conclusion": "官方规范直接处理多语种和重复引用，是古籍及东亚文献规则的重要来源。",
+      "conventions": [
+        "classical-text"
+      ],
+      "aiPolicy": {
+        "status": "not_checked",
+        "aiAuthorship": "not_checked",
+        "citationFormatting": "not_specified",
+        "languagePolishing": "not_specified",
+        "sourceFabrication": "not_checked",
+        "disclosureRequired": "journal_specific",
+        "verifiedAt": null,
+        "source": null
+      }
+    }
+  ]
+}

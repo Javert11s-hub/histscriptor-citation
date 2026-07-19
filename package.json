@@ -1,13 +1,14 @@
 {
-  "name": "histscriptor-basic-skill",
-  "version": "0.1.0",
+  "name": "histscriptor-citation",
+  "version": "0.2.0",
   "private": true,
-  "license": "AGPL-3.0-only",
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "test": "node --test tests/formatter.test.js tests/validation.test.js tests/batch.test.js tests/security.test.js"
+    "test": "node --test skill-tests/histscriptor-skill.test.mjs tests/release.test.mjs",
+    "self-check": "node skills/histscriptor-citation/scripts/histscriptor.mjs self-check",
+    "release:build": "node tools/build-release.mjs",
+    "release:verify": "node tools/build-release.mjs --verify"
   },
-  "engines": {
-    "node": ">=20"
-  }
+  "engines": { "node": ">=20" }
 }

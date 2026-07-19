@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use HistScriptor Citation, please cite this software."
+title: "HistScriptor Citation｜史笺引注助手"
+version: 0.2.0
+date-released: 2026-07-19
+license: Apache-2.0
+authors:
+  - name: "杨汶锦"
+repository-code: "https://github.com/youngwj325-hue/histscriptor-citation"

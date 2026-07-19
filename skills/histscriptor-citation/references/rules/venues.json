@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-07-18",
+  "venues": [
+    {
+      "id": "nankai-chunqiu-2026",
+      "name": "南开大学《春秋》2026年卷",
+      "year": 2026,
+      "source": "https://history.nankai.edu.cn/2026/0204/c16079a589735/page.htm",
+      "verifiedAt": "2026-07-18",
+      "baseStyle": "historical-research",
+      "baseVersion": "《历史研究》2004年第6期公布、2005年起实行的规定",
+      "overrides": ["统一使用脚注"],
+      "pending": []
+    },
+    {
+      "id": "ucass-youth-history-forum-2025",
+      "name": "中国社会科学院大学《青年史学论坛》2025",
+      "year": 2025,
+      "source": "https://xmjh.ucass.edu.cn/info/1036/1778.htm",
+      "verifiedAt": "2026-07-18",
+      "baseStyle": "historical-research",
+      "baseVersion": "刊于《历史研究》2007年的《中国社会科学杂志社关于引文注释的规定（试行）》",
+      "overrides": ["页下注圈码并每页重新排序", "必要时可少量夹注", "甲骨文、金文、简牍可按惯例正文夹注著录简称和编号"],
+      "pending": ["该参照文件与《历史研究》现行刊文的细节差异需按投稿方要求优先处理"]
+    },
+    {
+      "id": "xmu-history-frontier-forum-2019",
+      "name": "第十三届历史学前沿论坛",
+      "year": 2019,
+      "source": "https://history.xmu.edu.cn/info/1221/3501.htm",
+      "verifiedAt": "2026-07-18",
+      "baseStyle": "historical-research",
+      "baseVersion": "征稿启事所链接的《历史研究》注释体例，具体版本待核对",
+      "overrides": [],
+      "pending": ["不得自动替换为2026年核验版；提交前应核对主办方当前要求"]
+    },
+    {
+      "id": "bnu-chunqiu-2019",
+      "name": "北京师范大学《春秋学刊》2019春季卷",
+      "year": 2019,
+      "source": "https://history.bnu.edu.cn/tzgg/10d15f46daeb4ba49a94e3157bbb4446.htm",
+      "verifiedAt": "2026-07-18",
+      "baseStyle": "historical-research",
+      "baseVersion": "征稿启事未说明版本",
+      "overrides": ["一律页下注", "采用中文注法", "不另列参考文献", "转引资料必须注明转引出处"],
+      "pending": ["版本不明；只能作为历史场景示例，不代表当前征稿要求"]
+    }
+  ]
+}

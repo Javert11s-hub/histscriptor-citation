@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-07-18",
+  "formats": [
+    {
+      "id": "gbt7714-2025-numeric",
+      "name": "GB/T 7714—2025 顺序编码制",
+      "aliases": ["gbt7714-2025", "gb/t 7714—2025", "国标2025", "国标顺序编码制"],
+      "category": "bibliography",
+      "version": "2025",
+      "effectiveDate": "2026-07-01",
+      "defaultSort": "appearance",
+      "numbered": true,
+      "evidence": "official-standard",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C6CE52E55AC09B9C79A20AEA77CEDD14"
+    },
+    {
+      "id": "gbt7714-2025-authoryear",
+      "name": "GB/T 7714—2025 著者—出版年制",
+      "aliases": ["国标著者出版年制", "gbt7714-2025-author-year"],
+      "category": "bibliography",
+      "version": "2025",
+      "effectiveDate": "2026-07-01",
+      "defaultSort": "author",
+      "numbered": false,
+      "evidence": "official-standard",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C6CE52E55AC09B9C79A20AEA77CEDD14"
+    },
+    {
+      "id": "gbt7714-2015-numeric",
+      "name": "GB/T 7714—2015 顺序编码制（兼容）",
+      "aliases": ["gbt7714-2015", "国标2015"],
+      "category": "bibliography",
+      "version": "2015",
+      "effectiveDate": "2015-12-01",
+      "defaultSort": "appearance",
+      "numbered": true,
+      "evidence": "official-standard",
+      "status": "superseded"
+    },
+    {
+      "id": "gbt7714-2015-authoryear",
+      "name": "GB/T 7714—2015 著者—出版年制（兼容）",
+      "aliases": ["gbt7714-2015-author-year"],
+      "category": "bibliography",
+      "version": "2015",
+      "effectiveDate": "2015-12-01",
+      "defaultSort": "author",
+      "numbered": false,
+      "evidence": "official-standard",
+      "status": "superseded"
+    },
+    { "id": "apa-7", "name": "APA 7th 参考文献格式", "aliases": ["APA", "APA7"], "category": "bibliography", "defaultSort": "author", "numbered": false, "evidence": "public-guideline" },
+    { "id": "mla-9", "name": "MLA 9th 参考文献格式", "aliases": ["MLA", "MLA9"], "category": "bibliography", "defaultSort": "author", "numbered": false, "evidence": "public-guideline" },
+    { "id": "chicago-17", "name": "Chicago 17th 参考文献格式", "aliases": ["Chicago", "Chicago17"], "category": "bibliography", "defaultSort": "author", "numbered": false, "evidence": "public-guideline" },
+    { "id": "bibtex", "name": "BibTeX", "aliases": [], "category": "exchange", "defaultSort": "appearance", "numbered": false, "evidence": "exchange-format" },
+    { "id": "refworks", "name": "RefWorks", "aliases": ["RefWorks Tagged"], "category": "exchange", "defaultSort": "appearance", "numbered": false, "evidence": "exchange-format" },
+    { "id": "noteexpress", "name": "NoteExpress", "aliases": ["NoteExpress RIS"], "category": "exchange", "defaultSort": "appearance", "numbered": false, "evidence": "exchange-format" },
+    { "id": "notefirst", "name": "NoteFirst", "aliases": ["NoteFirst RIS"], "category": "exchange", "defaultSort": "appearance", "numbered": false, "evidence": "exchange-format" }
+  ],
+  "gbt7714_2025": {
+    "supersedes": "GB/T 7714—2015",
+    "systems": ["numeric", "author-year"],
+    "importantChanges": [
+      "按文献本体类型判断标识，在线获取不等于一律使用EB/OL",
+      "增加会议录、学位论文、报告、标准、网站和网页、档案、地图、数据集、预印本的独立著录规则",
+      "新增预印本文献类型标识PP，网站和网页使用EB，档案使用A，地图使用CM，数据集使用DS",
+      "创建或发布、修改日期与引用日期分别著录",
+      "数字对象唯一标识符扩展为永久标识符",
+      "非网络文献不因存在URL或DOI自动增加在线载体标识"
+    ]
+  }
+}
