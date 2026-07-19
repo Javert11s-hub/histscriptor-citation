@@ -627,6 +627,11 @@ async function selfCheck() {
     if (incompleteEvidence.length) errors.push(`${incompleteEvidence.length}项期刊规则缺少版本、核验日期或证据说明。`)
     const smoke = formatSource({ sourceType: 'book', authors: ['王明'], title: '近代中国史', place: '北京', publisher: '中华书局', year: '2020', locator: '12' }, 'historical-research', 'first')
     if (!smoke.ok || smoke.citation !== '王明：《近代中国史》，北京：中华书局，2020年，第12页。') errors.push('基础引注转换自检失败。')
+    const yuekan = convert({ target: '史学月刊', items: [
+      { sourceType: 'book', sourceId: 'yuekan-book', authors: ['王明'], title: '近代中国史', place: '北京', publisher: '中华书局', year: '2020', locator: '12' },
+      { sourceType: 'book', sourceId: 'yuekan-book', authors: ['王明'], title: '近代中国史', place: '北京', publisher: '中华书局', year: '2020', locator: '48' },
+    ] }, data.catalog)
+    if (!yuekan.conversionReady || yuekan.results[0]?.citation !== '王明：《近代中国史》，北京：中华书局，2020年，第12页。' || yuekan.results[1]?.citation !== '王明：《近代中国史》，第48页。') errors.push('史学月刊规则转换自检失败。')
   }
   const ruleSource = !active ? 'unavailable' : active.root === ruleRoots[0] ? 'installed-package' : 'development-fallback'
   if (ruleSource === 'development-fallback') warnings.push('当前使用项目开发目录中的规则；这不能证明安装包内规则完整。')
@@ -652,7 +657,7 @@ async function validate(data, generated = path.resolve('generated')) {
   if (data.catalog.schemaVersion !== engineContractVersion) errors.push(`规则契约版本应为${engineContractVersion}，实际为${data.catalog.schemaVersion ?? '缺失'}。`)
   if (data.catalog.journals.length !== 56) errors.push(`期刊数应为56，实际为${data.catalog.journals.length}。`)
   if (JSON.stringify(counts) !== JSON.stringify(data.catalog.supportSummary)) errors.push('支持等级统计与目录摘要不一致。')
-  for (const id of ['historical-research', 'world-history', 'modern-history-research']) {
+  for (const id of ['historical-research', 'world-history', 'modern-history-research', 'journal-008']) {
     const journal = data.catalog.journals.find((item) => item.id === id)
     if (!journal?.conversionReady || !journal.exact?.examples) errors.push(`${id} 缺少精确规则或示例。`)
   }

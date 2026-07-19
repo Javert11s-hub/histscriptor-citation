@@ -416,7 +416,7 @@
       ],
       "category": "历史学综合",
       "support": "complete",
-      "conversionReady": false,
+      "conversionReady": true,
       "guideline": {
         "title": "《史学月刊》中外文文献注释规则说明",
         "version": "现行规范文件；2026-07核验",
@@ -427,7 +427,7 @@
           "本地核验材料（不随公开包发布）"
         ],
         "additionalEvidence": "第二轮反馈含普通论文2篇、“读史札记”1篇。",
-        "pending": "无需继续搜集；后续整理文中夹注与页下注两套输出。"
+        "pending": "无需继续搜集；文中夹注由排版层按栏目选择，脚本生成对应引注内容。"
       },
       "noteSystem": {
         "placement": "普通栏目页下注；“读史札记”“笔谈”文中夹注",
@@ -443,6 +443,22 @@
       "coveredSources": "图书、期刊、报纸、未刊文献、网络资料和外文文献",
       "family": "历史学页下注—再次引用缩略",
       "conclusion": "规范全文与3篇近期文章相互核验，栏目差异已经确认。",
+      "exact": {
+        "summary": "普通栏目使用页下注；“读史札记”“笔谈”使用文中夹注。首次完整，后续省略出版者和时间；译著后续同时省略译者。",
+        "differences": [
+          "普通栏目页下注每页重新编号；“读史札记”“笔谈”改用文中夹注。",
+          "再次引用省略出版者和时间，不使用“前引书”。",
+          "译著再次引用同时省略译者。"
+        ],
+        "examples": {
+          "bookFirst": "王明：《近代中国史》，北京：中华书局，2020年，第12页。",
+          "bookSubsequent": "王明：《近代中国史》，第48页。",
+          "article": "李华：《区域史研究的新路径》，《史学月刊》2025年第2期，第33页。",
+          "foreignBook": "John Smith, *A History of Example*, London: Example Press, 2020, p. 12.",
+          "classical": "司马迁：《史记》卷6《秦始皇本纪》，北京：中华书局，2014年，第245页。",
+          "archive": "《某部关于某事的报告》（1947年6月27日），中国第二历史档案馆藏，档号：原始档号。"
+        }
+      },
       "conventions": [
         "historical-newspaper",
         "web-access-copy"
